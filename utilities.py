@@ -10,6 +10,14 @@ DEFAULT_COMMANDS = [
         },
     },
     {
+        "name": "Handshake",
+        "payload": {
+            "action": "handshake",
+            "client": "iot-device-management-ui",
+            "version": "1.0",
+        },
+    },
+    {
         "name": "Login",
         "payload": {
             "action": "login",
@@ -46,6 +54,11 @@ DEFAULT_COMMANDS = [
         },
     },
 ]
+
+
+def default_command_column_indices() -> tuple:
+    """Return grid column indices for DEFAULT_COMMANDS — one per command."""
+    return tuple(range(len(DEFAULT_COMMANDS)))
 
 
 class AppLogger:

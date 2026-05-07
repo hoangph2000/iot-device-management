@@ -20,7 +20,7 @@ JSON-based commands, debug APIs, and monitor responses in real time.
 -   📋 **Command input**
     -   Paste or edit JSON commands easily
 -   🎯 **Quick presets**
-    -   5 selectable default commands for fast testing
+    -   6 selectable default commands for fast testing
 -   🪵 **Live logging panel**
     -   Displays connection status, requests, responses, and errors
 -   🧵 **Non-blocking UI**
